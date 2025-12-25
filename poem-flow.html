@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>시 읽기 흐름</title>
+  <link rel="stylesheet" href="style-bright.css">
+</head>
+<body>
+
+<div class="wrap">
+
+<h2>① 시 한 행</h2>
+<div id="lineBox"></div>
+<button onclick="nextLine()">다음 행</button>
+
+<h3>② 이 문장을 읽고 드는 느낌을 골라 보자</h3>
+<button onclick="addTag('낯설다')">낯설다</button>
+<button onclick="addTag('좋다')">좋다</button>
+<button onclick="addTag('불편하다')">불편하다</button>
+<div id="tagBox"></div>
+
+<h3>③ 이 문장을 읽는 순간, 네 머릿속에 번쩍 스친 장면을 한 줄로 적어 보자</h3>
+<textarea id="sceneInput"></textarea>
+<button onclick="saveScene()">장면 저장</button>
+<div id="sceneBox"></div>
+
+<h3>④ 방금 적은 장면을 다시 바라보고, 가장 궁금해진 한 가지를 질문으로 만들어 보자</h3>
+<input id="questionInput">
+<button onclick="saveQuestion()">질문 저장</button>
+<div id="questionBox"></div>
+
+<h3>⑤ 질문의 근거가 되는 행을 눌러 보자</h3>
+<div id="evidenceBox"></div>
+
+<h3>⑥ 이 시를 한 바퀴 돌아 나온 너의 생각을 다섯 문장으로 남겨 보자</h3>
+<textarea id="finalReading"></textarea>
+<button onclick="finish()">완성</button>
+<div id="finalBox"></div>
+
+</div>
+
+<script src="poem-flow.js"></script>
+</body>
+</html>
